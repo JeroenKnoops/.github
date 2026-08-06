@@ -70,6 +70,8 @@ class Dashboard:
             dpi=72,
             facecolor=theme.background,
         )
+        self.figure.patch.set_edgecolor(theme.ink)
+        self.figure.patch.set_linewidth(0.9)
         self.canvas: Axes = self.figure.add_axes((0, 0, 1, 1))
         self.canvas.set(xlim=(0, width), ylim=(height, 0))
         self.canvas.axis("off")
@@ -124,7 +126,7 @@ class Dashboard:
             format="png",
             dpi=144,
             facecolor=self.theme.background,
-            edgecolor=self.theme.background,
+            edgecolor=self.theme.ink,
         )
         plt.close(self.figure)
 
