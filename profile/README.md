@@ -5,7 +5,7 @@
   <p>
     <b>Controlled failure.</b>
   </p>
-  <a href="https://nixos.org/"><img alt="NixOS" src="assets/nixos-88x31.png" width="88" height="31"></a>
+  <a href="https://nixos.org/"><img alt="NixOS" src="../assets/nixos-88x31.png" width="88" height="31"></a>
   <br/>
 </div>
 
@@ -24,9 +24,9 @@ Our main projects you might want to check out are:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/dark/org-activity-mobile.png">
-    <source media="(max-width: 600px)" srcset="assets/light/org-activity-mobile.png">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/org-activity.png">
-    <img alt="commit and issue activity" src="assets/light/org-activity.png" width="1024">
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="../assets/dark/org-activity-mobile.png">
+    <source media="(max-width: 600px)" srcset="../assets/light/org-activity-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/dark/org-activity.png">
+    <img alt="commit and issue activity" src="../assets/light/org-activity.png" width="1024">
   </picture>
 </p>
