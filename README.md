@@ -5,6 +5,7 @@
   <p>
     <b>Controlled failure.</b>
   </p>
+  <a href="https://nixos.org/"><img alt="NixOS" src="assets/nixos-88x31.png" width="88" height="31"></a>
   <br/>
 </div>
 
@@ -19,28 +20,13 @@ Our main projects you might want to check out are:
 - [Tack](https://github.com/manic-systems/tack): Flake-like toml Nix pins, lazily fetched and transformed.
 - [Ncro](https://github.com/manic-systems/circus): A Lightweight HTTP proxy for optimizing Nix cache routes for fast access.
 - [nixos-core](https://github.com/manic-systems/nixos-core): Core NixOS utilities in safe, portable Rust for NixOS and friends
+- [Evix](https://github.com/manic-systems/evix): Library-first async Nix evaluation engine for fast cached eval distribution
 
 <p align="center">
-  <img alt="Cumulative default-branch commits for manic-systems" src="assets/light/commit-history.svg#gh-light-mode-only">
-  <img alt="Cumulative default-branch commits for manic-systems" src="assets/dark/commit-history.svg#gh-dark-mode-only">
-</p>
-
-<p align="center">
-  <img alt="Key projects for manic-systems" src="assets/light/key-projects.svg#gh-light-mode-only">
-  <img alt="Key projects for manic-systems" src="assets/dark/key-projects.svg#gh-dark-mode-only">
-</p>
-
-<p align="center">
-  <img alt="People working on manic-systems" src="assets/light/people.svg#gh-light-mode-only">
-  <img alt="People working on manic-systems" src="assets/dark/people.svg#gh-dark-mode-only">
-</p>
-
-<p align="center">
-  <img alt="Language mix for manic-systems" src="assets/light/language-mix.svg#gh-light-mode-only">
-  <img alt="Language mix for manic-systems" src="assets/dark/language-mix.svg#gh-dark-mode-only">
-</p>
-
-<p align="center">
-  <img alt="Project themes for manic-systems" src="assets/light/project-themes.svg#gh-light-mode-only">
-  <img alt="Project themes for manic-systems" src="assets/dark/project-themes.svg#gh-dark-mode-only">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/dark/org-activity-mobile.png">
+    <source media="(max-width: 600px)" srcset="assets/light/org-activity-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/org-activity.png">
+    <img alt="commit and issue activity" src="assets/light/org-activity.png" width="1024">
+  </picture>
 </p>

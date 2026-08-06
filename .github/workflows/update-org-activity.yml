@@ -1,4 +1,4 @@
-name: Update organization cards
+name: Update organization activity
 
 on:
   schedule:
@@ -16,17 +16,17 @@ jobs:
 
       - uses: cachix/install-nix-action@v31
 
-      - name: Generate organization cards
+      - name: Generate organization activity dashboard
         env:
           GH_TOKEN: ${{ github.token }}
-        run: nix develop --command nu scripts/generate-org-cards.nu
+        run: nix develop --command python scripts/generate_org_activity.py
 
-      - name: Commit generated cards and README metrics
+      - name: Commit generated activity dashboard
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md assets
           if ! git diff --cached --quiet; then
-            git commit -m "Update organization cards"
+            git commit -m "Update organization activity"
             git push
           fi
