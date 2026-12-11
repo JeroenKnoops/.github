@@ -18,6 +18,6 @@ Our main projects you might want to check out are:
 - [Cade](https://github.com/manic-systems/cade): An intelligent, cascading environment manager.
 - [Inshellah](https://github.com/manic-systems/inshellah): The last word in [Nushell](https://nushell.sh) completions.
 - [Tack](https://github.com/manic-systems/tack): Flake-like toml Nix pins, lazily fetched and transformed.
-- [Ncro](https://github.com/manic-systems/circus): A Lightweight HTTP proxy for optimizing Nix cache routes for fast access.
+- [Ncro](https://github.com/manic-systems/ncro): A Lightweight HTTP proxy for optimizing Nix cache routes for fast access.
 - [nixos-core](https://github.com/manic-systems/nixos-core): Core NixOS utilities in safe, portable Rust for NixOS and friends
 - [Evix](https://github.com/manic-systems/evix): Library-first async Nix evaluation engine for fast cached eval distribution
